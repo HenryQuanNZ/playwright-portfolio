@@ -11,12 +11,12 @@ export class LoginPage {
     this.page = page;
     this.usernameInput = page.locator('#username');
     this.passwordInput = page.locator('#password');
-    this.loginButton = page.locator('button[type="submit"]');
-    this.errorMessage = page.locator('.flash.error');
+    this.loginButton = page.locator('#submit');
+    this.errorMessage = page.locator('#error');
   }
 
   async goto(): Promise<void> {
-    await this.page.goto('https://the-internet.herokuapp.com/login');
+    await this.page.goto('https://practicetestautomation.com/practice-test-login/');
   }
 
   async login(username: string, password: string): Promise<void> {
